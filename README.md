@@ -1,4 +1,4 @@
-- 👋 Hi, I’m turentop. I'm from China. My Chinese name is 李文钧.
+- 👋 Hi, I’m turentop. I'm from China.
 - 👀 My interest is in the study of computers.
 - 🌱 I am currently in the sixth grade of primary school（ I am currently busy with my studies）.
 - 📫 My email address is turentop2012@163.com（You are welcome to chat with me,I may not have time lately）
